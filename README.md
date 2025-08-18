@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [IEEE website SB branch](ieeemust.org)
 
-- 🌱 I’m currently learning **java script**
+- 🌱 I’m currently learning **React**
 
 - 📫 How to reach me **mohamedmamdouh56789@gmail.com**
 
